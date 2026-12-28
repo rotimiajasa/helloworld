@@ -15,8 +15,8 @@
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="london.webp">
   <link rel="preload" as="font" href="DMSans_700Bold.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="site.css?v=2">
+  <script defer src="site.js?v=2"></script>
 </head>
 <body id="home">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -55,28 +55,38 @@
   <section class="wrap services" id="services" aria-labelledby="services-title">
    <div class="kicker">What we do</div>
    <h2 id="services-title">Our services</h2>
+   <p class="intro">Choose support for a single tender or build a process your team can use for every bid.</p>
    <div class="cards">
     <article>
-     <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="5" width="26" height="35" rx="4"/><path d="M13 13h12M13 20h7M13 27h3"/><circle cx="31" cy="29" r="10"/><path d="m38 36 7 7m-18-14 3 3 5-6"/></svg>
-     <h3><button data-info="matching" aria-haspopup="dialog">Tender matching<svg aria-hidden="true"><use href="#up-right"/></svg></button></h3>
-     <p>See relevant UK opportunities, key requirements and the first deadline you need to meet.</p>
+     <img class="service-photo" src="tender-search.jpg" width="840" height="520" alt="">
+     <h3>Tender matching</h3>
+     <p>We screen UK public notices for your sector, location and capacity. Your shortlist shows what each buyer needs, any conditions you must meet and when to act.</p>
+     <button data-info="matching" aria-haspopup="dialog" aria-label="View details for tender matching">View details <svg aria-hidden="true"><use href="#right"/></svg></button>
     </article>
     <article>
-     <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M28 6H10a4 4 0 0 0-4 4v29a4 4 0 0 0 4 4h26a4 4 0 0 0 4-4V26M13 15h10M13 22h5M13 35h3M38 6l5 5a2 2 0 0 1 0 3L29 28l-9 3 3-9L37 6Zm-5 5 7 7"/></svg>
-     <h3><button data-info="bids" aria-haspopup="dialog">Bid consultancy<svg aria-hidden="true"><use href="#up-right"/></svg></button></h3>
-     <p>Check eligibility, gather evidence and write responses that address the buyer’s scoring criteria.</p>
+     <img class="service-photo" src="bid-review.jpg" width="840" height="520" alt="">
+     <h3>Bid consultancy</h3>
+     <p>We check your eligibility, identify missing evidence and help write and review answers against the buyer’s scoring criteria. You keep control of pricing and submission.</p>
+     <button data-info="bids" aria-haspopup="dialog" aria-label="View details for bid consultancy">View details <svg aria-hidden="true"><use href="#right"/></svg></button>
     </article>
     <article>
-     <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="5"/><rect x="18" y="18" width="12" height="12" rx="2"/><path d="M16 4v6m8-6v6m8-6v6M16 38v6m8-6v6m8-6v6M4 16h6m-6 8h6m-6 8h6m28-16h6m-6 8h6m-6 8h6"/></svg>
-     <h3><button data-info="technology" aria-haspopup="dialog">IT consultancy<svg aria-hidden="true"><use href="#up-right"/></svg></button></h3>
-     <p>Identify where automation can cut repetitive work and where your team needs to make the call.</p>
+     <img class="service-photo" src="it-consulting.jpg" width="840" height="520" alt="">
+     <h3>IT consultancy</h3>
+     <p>We review how tenders move from your inbox to your bid team. We show where automation can reduce duplicate work and where a person should check the result.</p>
+     <button data-info="technology" aria-haspopup="dialog" aria-label="View details for it consultancy">View details <svg aria-hidden="true"><use href="#right"/></svg></button>
     </article>
     <article>
-     <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="m2 18 22-11 22 11-22 11Zm8 4v11q14 11 28 0V22m6-3v13m-2 5 2-5 2 5M24 18l19 2"/></svg>
-     <h3><button data-info="training" aria-haspopup="dialog">Team training<svg aria-hidden="true"><use href="#up-right"/></svg></button></h3>
-     <p>Practise reading notices, checking AI summaries and preparing a bid with your colleagues.</p>
+     <img class="service-photo" src="workshop.jpg" width="840" height="520" alt="">
+     <h3>Team training</h3>
+     <p>Your team works through a sample tender, checks an AI summary against the original notice and practises scoring a response from the buyer’s perspective.</p>
+     <button data-info="training" aria-haspopup="dialog" aria-label="View details for team training">View details <svg aria-hidden="true"><use href="#right"/></svg></button>
     </article>
    </div>
+   <!-- Service photographs licensed under https://unsplash.com/license -->
+<!-- tender-search.jpg by Mediamodifier on Unsplash · https://unsplash.com/photos/black-magnifying-glass-on-white-paper-yx17UuZw1Ck -->
+<!-- bid-review.jpg by Olena Kholina on Unsplash · https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw -->
+<!-- it-consulting.jpg by Vitaly Gariev on Unsplash · https://unsplash.com/photos/two-colleagues-discussing-charts-on-a-laptop-screen-JS5dEcIYpxI -->
+<!-- workshop.jpg by Vitaly Gariev on Unsplash · https://unsplash.com/photos/man-presenting-ideas-on-whiteboard-to-colleagues-QiUWAuFleVg -->
   </section>
   <section id="approach" aria-labelledby="approach-title">
    <div class="wrap split">
@@ -113,6 +123,8 @@
    <div class="faq">
     <details open><summary>What does a tender brief include?</summary><p>We outline the work, location, value where published and key dates. We flag requirements such as insurance cover, minimum turnover and mandatory site visits so you can decide whether to bid.</p></details>
     <details><summary>Can you help with a tender we’ve found?</summary><p>Yes. Share the public notice link and your deadline. We can check eligibility, identify gaps in your evidence and review draft responses against the award criteria.</p></details>
+    <details><summary>What should we send to get started?</summary><p>For a search, share your services, coverage area and preferred contract size. For an existing bid, send the public notice link, the next deadline and the questions you want help with. Please leave confidential documents out of your first email.</p></details>
+    <details><summary>Can we book training without a live tender?</summary><p>Yes. We can use a sample notice and a fictional supplier so your team can practise checking requirements and reviewing answers without sharing client information.</p></details>
     <details><summary>Who signs and submits the bid?</summary><p>Your team confirms the facts, approves the price, signs the declarations and submits the bid through the buyer’s chosen route. We can help prepare a final checklist.</p></details>
    </div>
   </section>
@@ -144,12 +156,23 @@
  </div>
 </footer>
 <dialog aria-labelledby="service-title">
- <button class="close" aria-label="Close details"><svg aria-hidden="true"><use href="#close"/></svg></button>
- <div class="kicker" id="category"></div>
- <h2 id="service-title"></h2>
- <p id="description"></p>
- <h3>What you get</h3><ul id="outputs"></ul>
- <a class="btn dark" id="enquire"><span></span><svg aria-hidden="true"><use href="#mail"/></svg></a>
+ <div class="detail-head">
+  <div>
+   <div class="kicker" id="category"></div>
+   <h2 id="service-title"></h2>
+  </div>
+  <button class="close" aria-label="Close details" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <div class="detail-body" tabindex="0" role="region" aria-label="Service information">
+  <p id="description"></p>
+  <h3>What you get</h3>
+  <ul id="outputs"></ul>
+  <div class="highlight"><b>Example</b><span id="example"></span></div>
+ </div>
+ <div class="detail-foot">
+  <a class="btn dark" id="enquire"><span></span><svg aria-hidden="true"><use href="#mail"/></svg></a>
+  <small>info@trellisgate.co.uk</small>
+ </div>
 </dialog>
 </body>
 </html>
